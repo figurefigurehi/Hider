@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "modveil",
+  "version": "1.0.0",
+  "name": "Supportium",
+  "description": "Mod for optimization in game startups",
+  "environment": "client",
+  "mixins": ["modveil.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "modmenu": ">=17.0.0-"
+  }
+}
