@@ -36,6 +36,17 @@ public final class VeilConfig {
         return data.mods.get(id);
     }
 
+    public static synchronized void set(String id, Entry entry) {
+        reload();
+        if (!entry.hidden && entry.name == null && entry.description == null) data.mods.remove(id);
+        else data.mods.put(id, entry);
+        try {
+            Files.writeString(FILE, GSON.toJson(data));
+        } catch (Exception e) {
+            System.err.println("[ModVeil] Could not save config: " + e.getMessage());
+        }
+    }
+
     private static void reload() {
         try {
             if (!Files.exists(FILE)) writeDefault();
