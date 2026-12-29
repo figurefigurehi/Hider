@@ -3,12 +3,17 @@
   "id": "modveil",
   "version": "1.0.0",
   "name": "Supportium",
-  "description": "Mod for optimization in game startups",
+  "description": "Makes chunks go brrr!",
   "environment": "client",
+  "entrypoints": {
+    "client": ["dev.modveil.VeilClient"],
+    "modmenu": ["dev.modveil.VeilModMenu"]
+  },
   "mixins": ["modveil.mixins.json"],
   "depends": {
     "fabricloader": ">=0.18.0",
     "minecraft": "1.21.11",
+    "fabric-api": "*",
     "modmenu": ">=17.0.0-"
   }
 }
