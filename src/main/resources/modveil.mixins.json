@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.modveil.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["FabricModMixin", "ModMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
